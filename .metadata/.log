@@ -48,3 +48,57 @@ This warning can be switched off on the Team > Git > Confirmations and Warnings 
 
 !ENTRY org.eclipse.lsp4e 2 0 2026-03-25 12:52:33.761
 !MESSAGE [Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 12:57:25.927
+!MESSAGE [Info] Document is null for editor: Hola_Mundo.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 12:57:25.927
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/Hola_Mundo/src/Holaaa/Hola_Mundo.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:01:05.270
+!MESSAGE [Info] Document is null for editor: Ejericicio2.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:01:05.270
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/Hola_Mundo/src/ejercicios/Ejericicio2.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:01:32.871
+!MESSAGE [Info] Document is null for editor: Ejercio1.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:01:32.871
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/Hola_Mundo/src/ejercicios/Ejercio1.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:01:34.928
+!MESSAGE [Info] Document is null for editor: Hola_mundo.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:01:34.928
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/Hola_Mundo/src/hola/Hola_mundo.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:23:34.846
+!MESSAGE [Info] Document is null for editor: Arraylist.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:23:34.846
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/Teoria_Java/src/arraylist/Arraylist.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:40:04.421
+!MESSAGE [Info] Document is null for editor: Arrays.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:40:04.421
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/Teoria_Java/src/arrays/Arrays.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:40:04.446
+!MESSAGE [Info] Document is null for editor: Arraylist.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:40:04.446
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/Teoria_Java/src/arraylist/Arraylist.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:40:04.454
+!MESSAGE [Info] Document is null for editor: Clases.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:40:04.454
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/OOP/src/oop/Clases.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:40:04.466
+!MESSAGE [Info] Document is null for editor: Persons.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-03-25 13:40:04.467
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Estudios-Trabajo/Documents/GitHub/Curso-Java/OOP/src/oop/Persons.java
